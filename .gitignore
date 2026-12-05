@@ -1,0 +1,16 @@
+.gradle/
+build/
+/local.properties
+.idea/
+*.iml
+.DS_Store
+.kotlin/
+.cxx/
+app/.cxx/
+# signing material stays out of git
+*.jks
+*.keystore
+keystore.properties
+# produced by scripts/build-core.sh
+app/libs/
+app/src/main/assets/licenses.txt
